@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Logistics.API/Logistics.API.csproj" Id="3a42a83e-d3fd-46d5-8ca4-8df806e06e4f" />
+  <Project Path="Logistics.Application/Logistics.Application.csproj" />
+  <Project Path="Logistics.Domain/Logistics.Domain.csproj" />
+  <Project Path="Logistics.Infrastructure/Logistics.Infrastructure.csproj" Id="bb718a1f-4150-4c66-98e7-e001fa090fbf" />
+</Solution>
